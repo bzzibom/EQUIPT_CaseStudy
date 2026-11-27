@@ -1,0 +1,1 @@
+# EQUIPT_CaseStudy
